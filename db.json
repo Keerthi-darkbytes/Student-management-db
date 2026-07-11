@@ -1,11 +1,6 @@
 {
   "students": [
     {
-      "id": 2,
-      "name": "Arthi",
-      "course": "java"
-    },
-    {
       "id": 3,
       "name": "Ramya",
       "course": "java"
